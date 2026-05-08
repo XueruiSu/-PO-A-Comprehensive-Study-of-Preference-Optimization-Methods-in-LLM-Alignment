@@ -12,4 +12,11 @@ We discuss three primary categories of research: algorithmic, analytical, and ap
 
 <img width="1398" height="1002" alt="image" src="https://github.com/user-attachments/assets/b445132a-0857-4daa-b5b4-c2b9d51e6eed" />
 
-
+```bibtex
+@article{su2025xpo,
+  title={star PO: A Comprehensive Study of Preference Optimization Methods in LLM Alignment},
+  author={Su, Xuerui and Jiapeng, Yang and Honglin, Lin and Yue, Wang and Lijun, Wu}, 
+  journal={https://github.com/XueruiSu/xPO},
+  year={2025}
+}
+```
